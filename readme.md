@@ -2,6 +2,8 @@
 
 A web-based control panel for managing tunasync.
 
+[中文文档](readme_cn.md)
+
 ## 📸 Preview
 
 ![Preview](pics/tunasync-panel-preview.webp)
@@ -78,4 +80,4 @@ The project is a monorepo using npm workspaces:
 
 ## 📄 License
 
-This project is licensed under the ISC License. See the `package.json` file for details.
+This project is licensed under the BSD-3-Clause License. See the `package.json` file for details.

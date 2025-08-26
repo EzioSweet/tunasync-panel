@@ -2,6 +2,10 @@
 
 基于网页的 tunasync 管理控制台。
 
+## 📸 预览
+
+![Preview](pics/tunasync-panel-preview.webp)
+
 ## ✨ 功能特性
 
 - 现代化的网页交互界面
@@ -75,4 +79,4 @@ npm start
 
 ## 📄 许可证
 
-本项目采用 ISC 许可证，详见 `package.json` 文件。
+本项目采用 BSD-3-Clause 许可证，详见 `package.json` 文件。
