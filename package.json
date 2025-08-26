@@ -1,0 +1,20 @@
+{
+  "name": "tunasync-panel",
+  "version": "0.1.0.alpha",
+  "license": "BSD-3-Clause",
+  "author": "EzioSweet",
+  "description": "A web-based control panel for managing tunasync.",
+  "homepage": "https://github.com/EzioSweet/tunasync-panel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EzioSweet/tunasync-panel.git"
+  },
+  "keywords": ["tunasync", "rsync", "mirror", "git"],
+  "workspaces":[
+    "packages/frontend",
+    "packages/backend"
+  ],
+  "scripts": {
+    "start": "npm run dev -w frontend & npm run start -w backend"
+  }
+}

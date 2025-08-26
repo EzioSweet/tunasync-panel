@@ -1,0 +1,4 @@
+tunasyncConfig = "/home/eziosweet/tunasync-demo/worker.conf"
+tunasyncPort =  12345
+tunasyncWorkerID = "worker"
+port = 3000
